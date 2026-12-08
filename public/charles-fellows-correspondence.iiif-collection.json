@@ -1,6 +1,6 @@
 {
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://data.getty.edu/research/collections/component/d531d6ce-2778-5c2b-9c5e-1e7a09e95195#iiif-collection",
+  "id": "hhttps://www.davidnewbury.com/charles-fellows-correspondence.iiif-collection.json",
   "type": "Collection",
   "label": {
     "en": [
