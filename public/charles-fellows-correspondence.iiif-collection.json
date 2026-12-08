@@ -1,6 +1,6 @@
 {
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "hhttps://www.davidnewbury.com/charles-fellows-correspondence.iiif-collection.json",
+  "id": "https://www.davidnewbury.com/charles-fellows-correspondence.iiif-collection.json",
   "type": "Collection",
   "label": {
     "en": [
